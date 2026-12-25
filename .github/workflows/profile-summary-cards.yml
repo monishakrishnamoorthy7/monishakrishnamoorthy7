@@ -1,0 +1,29 @@
+
+name: Generate Animated GitHub Statistics
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate Profile Summary Cards
+        uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN }}
+        with:
+          USERNAME: monishakrishnamoorthy7
+          BRANCH_NAME: main
+          TIME_ZONE: Asia/Kolkata
+          THEME: github_dark
+          ANIMATION: load
+          DURATION: "3"
