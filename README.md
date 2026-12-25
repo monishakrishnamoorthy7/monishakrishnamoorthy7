@@ -157,33 +157,29 @@ Chennai Institute of Technology, Chennai
 
 ---
 
+
 ## 📊 GitHub Statistics
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=monishakrishnamoorthy7&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=monishakrishnamoorthy7&theme=tokyonight&hide_border=true" />
-</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=monishakrishnamoorthy7&show_icons=true&theme=tokyonight)
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=monishakrishnamoorthy7&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=monishakrishnamoorthy7&layout=compact&theme=tokyonight)
 
 ---
 
 ## 📈 Contribution Activity
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=monishakrishnamoorthy7&theme=tokyo-night&hide_border=true" />
-</p>
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=monishakrishnamoorthy7&theme=tokyo-night)
 
 ---
 
 ## 🤝 Let's Connect!
 
-## 🤝 Let's Connect!
+[![Email](https://img.shields.io/badge/Email-Contact_Me-red?style=for-the-badge&logo=gmail)](mailto:monishak.cse2024@citchennai.net)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow_Me-black?style=for-the-badge&logo=github)](https://github.com/monishakrishnamoorthy7)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/themonisha/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode)](https://leetcode.com/u/monimonisha07/)
 
-\<p align="center">   \<a href="mailto\:monishak.cse2024\@citchennai.net">     \<img src="[https://img.shields.io/badge/Email-Contact_Me-red?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact_Me-red?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://github.com/monishakrishnamoorthy7](https://github.com/monishakrishnamoorthy7)">     \<img src="[https://img.shields.io/badge/GitHub-Follow_Me-black?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow_Me-black?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/themonisha/](https://www.linkedin.com/in/themonisha/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect_With_Me-blue?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect_With_Me-blue?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://leetcode.com/u/monimonisha07/](https://leetcode.com/u/monimonisha07/)">     \<img src="[https://img.shields.io/badge/LeetCode-View_Profile-orange?style=for-the-badge&logo=leetcode&logoColor=white](https://img.shields.io/badge/LeetCode-View_Profile-orange?style=for-the-badge\&logo=leetcode\&logoColor=white)" />   \</a> \</p>
+📍 Chennai, Tamil Nadu, India
 
-\<p align="center">   📍 Chennai, Tamil Nadu, India \</p>
+✨ Let's connect, collaborate and build something impactful!
 
-\<p align="center">   ✨ Let's connect, collaborate and build something impactful! \</p>
