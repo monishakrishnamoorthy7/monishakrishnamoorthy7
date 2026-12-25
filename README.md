@@ -158,15 +158,6 @@ Chennai Institute of Technology, Chennai
 ---
 
 
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=monishakrishnamoorthy7&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=monishakrishnamoorthy7&layout=compact&theme=tokyonight)
-
----
-
-
 ## 🐍 Watch My Contributions Come Alive!
 
 <p align="center">
