@@ -166,9 +166,20 @@ Chennai Institute of Technology, Chennai
 
 ---
 
-## 📈 Contribution Activity
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=monishakrishnamoorthy7&theme=tokyo-night)
+## 🐍 Watch My Contributions Come Alive!
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/monishakrishnamoorthy7/monishakrishnamoorthy7/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/monishakrishnamoorthy7/monishakrishnamoorthy7/output/github-snake.svg" />
+    <img alt="GitHub Contribution Snake"
+      src="https://raw.githubusercontent.com/monishakrishnamoorthy7/monishakrishnamoorthy7/output/github-snake.svg" />
+  </picture>
+</p>
+
 
 ---
 
