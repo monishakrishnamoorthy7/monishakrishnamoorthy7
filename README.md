@@ -26,47 +26,40 @@
 <!-- TERMINAL DASHBOARD -->
 <!-- ========================================= -->
 
-<h2 align="center">⌨️ Developer Dashboard</h2>
-
 <div align="center">
 
 <table>
 <tr>
-<td width="45%" align="center" valign="middle">
+<td width="40%" align="center" valign="middle">
 
-<img src="./Profile.jpeg" width="220" alt="Monisha Profile" />
+<img src="./Profile.jpeg" width="220" alt="Monisha K" />
 
-**MONISHA K**
+<h3>MONISHA K</h3>
 
-`Computer Science Engineer`
-
-`Developer | Problem Solver`
+<p>Computer Science Engineer</p>
 
 </td>
 
-<td width="55%" valign="middle">
+<td width="60%" valign="middle">
 
-```text
-┌───[ MONISHA@developer ]────────┐
-│                                │
-│  > whoami                      │
-│  Computer Science Student      │
-│                                │
-│  > education                   │
-│  Chennai Institute of Tech     │
-│  B.E. CSE | 2024 - 2028        │
-│                                │
-│  > interests                   │
-│  Full Stack Development        │
-│  Artificial Intelligence       │
-│  Machine Learning              │
-│  Competitive Programming       │
-│                                │
-│  > current_focus               │
-│  Building & Learning           │
-│                                │
-└────────────────────────────────┘
-```
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&pause=1200&color=36BCF7&width=450&lines=%3E+whoami;%3E+Computer+Science+Student;%3E+Full+Stack+Developer;%3E+AI+%2F+ML+Enthusiast;%3E+LeetCode+Knight;%3E+Always+Building+Something" />
+
+**🎓 Education**
+
+Chennai Institute of Technology
+
+B.E. Computer Science | 2024–2028
+
+**💻 Interests**
+
+- Full Stack Development
+- Artificial Intelligence
+- Machine Learning
+- Competitive Programming
+
+**🚀 Current Focus**
+
+Building real-world projects and improving problem-solving skills.
 
 </td>
 </tr>
@@ -74,7 +67,6 @@
 
 </div>
 
-<br/>
 
 <!-- ========================================= -->
 <!-- CONTRIBUTION ACTIVITY -->
