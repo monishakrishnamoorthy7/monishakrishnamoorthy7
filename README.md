@@ -1,29 +1,29 @@
-\<!-- PROFILE HEADER -->
+<!-- PROFILE HEADER -->
 
-\<table> \<tr> \<td width="65%" valign="middle">
+<table>
+  <tr>
+    <td width="65%" valign="middle">
 
-\<h1>Hey there! 👋 I'm Monisha K\</h1>
+      <h1>Hey there! 👋 I'm Monisha K</h1>
 
-\<h3>Computer Science Engineering Student | Software Developer | Data Science & AI/ML Enthusiast\</h3>
+      <h3>Computer Science Engineering Student | Software Developer | Data Science & AI/ML Enthusiast</h3>
 
-\<p> 💻 Passionate about Software Development, Data Science and AI/ML.\<br/> 🧠 823+ LeetCode Problems Solved | Knight Badge\<br/> ☁️ AWS Certified Cloud Practitioner & AI Practitioner\<br/> 🤖 Exploring Machine Learning, NLP and RAG\<br/> 🚀 Always Learning and Building! \</p>
+      <p>
+        💻 Passionate about Software Development, Data Science and AI/ML.<br/>
+        🧠 823+ LeetCode Problems Solved | Knight Badge<br/>
+        ☁️ AWS Certified Cloud Practitioner & AI Practitioner<br/>
+        🤖 Exploring Machine Learning, NLP and RAG<br/>
+        🚀 Always Learning and Building!
+      </p>
 
-\</td> \<td width="35%" align="center">
-
-\<img src="./profile.jpg" width="220" alt="Monisha's Profile Photo"/>
-
-\</td> \</tr> \</table>
-
-\<p align="center">   \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub!;Building+Intelligent+Solutions;Exploring+AI%2FML+%26+Data+Science;823%2B+LeetCode+Problems+Solved;Always+Learning+and+Building](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=22\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=650\&lines=Welcome+to+my+GitHub!;Building+Intelligent+Solutions;Exploring+AI%2FML+%26+Data+Science;823%2B+LeetCode+Problems+Solved;Always+Learning+and+Building)!" /> \</p>
-
-\<p align="center">
-&#x20; \<a href="[https://github.com/monishakrishnamoorthy7](https://github.com/monishakrishnamoorthy7)">
-&#x20;   \<img src="[https://komarev.com/ghpvc/?username=monishakrishnamoorthy7&label=Profile%20Views&color=blueviolet&style=flat](https://komarev.com/ghpvc/?username=monishakrishnamoorthy7\&label=Profile%20Views\&color=blueviolet\&style=flat)" />
-&#x20; \</a>
-\</p>
+    </td>
+    <td width="35%" align="center">
+      <img src="./Profile.jpeg" width="220" alt="Monisha's Profile Photo"/>
+    </td>
+  </tr>
+</table>
 
 ---
-
 ---
 
 ## 👩‍💻 About Me
